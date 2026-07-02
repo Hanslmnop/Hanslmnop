@@ -12,8 +12,8 @@
 
 ## 🎓 Education
 
-- **Bachelor of Computer Science** (2024-Present)
-- **Bachelor of Science (Major: Chemistry)** (2024-Present)
+- **Bachelor of Computer Science @ University of Queensland** - (2024-Present)
+- **Bachelor of Science (Major: Chemistry) @ University of Queensland** - (2024-Present)
 
 ## 🔗 Connect with me
 
