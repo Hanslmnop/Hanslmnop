@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Animated Header -->
-<img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&size=35&duration=4000&color=00D4FF&center=true&vCenter=true&width=800&height=80&lines=Hello,+Welcome+To+My+Git+Profile+%F0%9F%91%8B;South-East Queensland,+Australia+%F0%9F%87%A6%F0%9F%87%BA;" alt="Typing Animation" />
+<img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&size=35&duration=4000&color=00D4FF&center=true&vCenter=true&width=800&height=80&lines=Hello,+Welcome+To+My+Git+Profile+%F0%9F%91%8B;Sydney,+Australia+%F0%9F%87%A6%F0%9F%87%BA;" alt="Typing Animation" />
 
 <!-- Profile Views -->
 <p align="center"> 
