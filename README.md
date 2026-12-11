@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Animated Header -->
-<img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&size=32&duration=3500&pause=1000&color=00D4FF&center=true&vCenter=true&width=700&height=70&lines=Hi,+I'm+Hans+%F0%9F%91%8B;CS+%26+Chemistry+@+UQ;Brisbane,+Australia+%F0%9F%87%A6%F0%9F%87%BA" alt="Typing Animation" />
+<img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&size=32&duration=3500&pause=1000&color=00D4FF&center=true&vCenter=true&width=700&height=70&lines=Hi,+I'm+Just Another Human Being+%F0%9F%91%8B;CS+%26+Chemistry+@+UQ;Brisbane,+Australia+%F0%9F%87%A6%F0%9F%87%BA" alt="Typing Animation" />
 
 <p>
   <img src="https://komarev.com/ghpvc/?username=hanslmnop&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
@@ -25,7 +25,7 @@ I'm a dual-degree student at the **University of Queensland** studying Computer 
 - 🔭 Currently working on: *add your current project here*
 - 🌱 Currently learning: *e.g. Haskell, deep learning, algorithms*
 - 💬 Ask me about: *Python, Java, C/C++, ...*
-- ⚡ Fun fact: *add something memorable*
+- ⚡ Fun fact: *The sky is not the limit.*
 
 ## 🎓 Education
 
@@ -33,14 +33,6 @@ I'm a dual-degree student at the **University of Queensland** studying Computer 
 |---|---|---|
 | Bachelor of Computer Science | University of Queensland | 2024 – Present |
 | Bachelor of Science (Major: Chemistry) | University of Queensland | 2024 – Present |
-
-## 🚀 Featured Projects
-
-| Project | Description | Tech |
-|---|---|---|
-| [**Project One**](https://github.com/hanslmnop/repo-name) | One-line description of what it does | `Python` `TensorFlow` |
-| [**Project Two**](https://github.com/hanslmnop/repo-name) | One-line description of what it does | `Java` |
-| [**Project Three**](https://github.com/hanslmnop/repo-name) | One-line description of what it does | `C++` |
 
 ## 💻 Tech Stack
 
