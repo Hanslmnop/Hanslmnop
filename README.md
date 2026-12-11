@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Animated Header -->
-<img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&size=32&duration=3500&pause=1000&color=00D4FF&center=true&vCenter=true&width=700&height=70&lines=Hi,+I'm+Just Another Human Being+%F0%9F%91%8B;CS+%26+Chemistry+@+UQ;Brisbane,+Australia+%F0%9F%87%A6%F0%9F%87%BA" alt="Typing Animation" />
+<img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&size=32&duration=3500&pause=1000&color=00D4FF&center=true&vCenter=true&width=700&height=70&lines=Hi,+I%27m+just+another+human+being+%F0%9F%91%8B;CS+%26+Chemistry+@+UQ;Brisbane,+Australia+%F0%9F%87%A6%F0%9F%87%BA" alt="Typing Animation" />
 
 <p>
   <img src="https://komarev.com/ghpvc/?username=hanslmnop&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
@@ -22,10 +22,10 @@
 
 I'm a dual-degree student at the **University of Queensland** studying Computer Science and Chemistry. I'm interested in the overlap between the two: computational chemistry, data analysis, and machine learning for scientific problems.
 
-- 🔭 Currently working on: *add your current project here*
-- 🌱 Currently learning: *e.g. Haskell, deep learning, algorithms*
-- 💬 Ask me about: *Python, Java, C/C++, ...*
-- ⚡ Fun fact: *The sky is not the limit.*
+- 🔭 Currently working on: my university coursework and side projects
+- 🌱 Currently learning: Haskell, machine learning, algorithms
+- 💬 Ask me about: Python, Java, C/C++, or how chemistry and code overlap
+- ⚡ Fun fact: The sky is not the limit.
 
 ## 🎓 Education
 
@@ -54,7 +54,7 @@ I'm a dual-degree student at the **University of Queensland** studying Computer 
 <div align="center">
 
 <img src="https://github-readme-stats.vercel.app/api?username=hanslmnop&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117" alt="GitHub Stats" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hanslmnop&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&exclude_repo=&hide=markdown" alt="Top Languages" height="165" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hanslmnop&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&hide=markdown" alt="Top Languages" height="165" />
 
 <br>
 
